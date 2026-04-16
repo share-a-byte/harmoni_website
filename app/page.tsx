@@ -111,6 +111,7 @@ export default function Home() {
                   <span className="text-teal-700">45,000 products</span> on Sephora.
                 </h2>
                 <p className="mt-8 text-xl sm:text-2xl text-slate-600 font-light leading-relaxed">
+                  complicated terms like
                   <span className={`${playfair.className} italic text-2xl sm:text-4xl text-teal-800 font-medium tracking-wide`}>‘low porosity,’ ‘surfactants,’ ‘chelating agents’...</span>
                 </p>
               </div>
